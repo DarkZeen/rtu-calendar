@@ -536,54 +536,6 @@
    "start": "2026-12-01T16:30:00+02:00",
    "subj": "Automobiļu zinātnes pamati"
   },
-  "1675525-98213": {
-   "end": "2026-12-08T18:05:00+02:00",
-   "h": "b6c8022ae672f4d7",
-   "room": "Ķīpsalas 6B - 318",
-   "seq": 1,
-   "start": "2026-12-08T16:30:00+02:00",
-   "subj": "Automobiļu zinātnes pamati"
-  },
-  "1675526-98213": {
-   "end": "2026-12-15T18:05:00+02:00",
-   "h": "65abbed36ee3a031",
-   "room": "Ķīpsalas 6B - 318",
-   "seq": 1,
-   "start": "2026-12-15T16:30:00+02:00",
-   "subj": "Automobiļu zinātnes pamati"
-  },
-  "1675527-98213": {
-   "end": "2026-12-22T18:05:00+02:00",
-   "h": "8c13f26519b1efea",
-   "room": "Ķīpsalas 6B - 318",
-   "seq": 1,
-   "start": "2026-12-22T16:30:00+02:00",
-   "subj": "Automobiļu zinātnes pamati"
-  },
-  "1675528-98213": {
-   "end": "2027-01-05T18:05:00+02:00",
-   "h": "bc1291737a2000a1",
-   "room": "Ķīpsalas 6B - 318",
-   "seq": 1,
-   "start": "2027-01-05T16:30:00+02:00",
-   "subj": "Automobiļu zinātnes pamati"
-  },
-  "1675529-98213": {
-   "end": "2027-01-12T18:05:00+02:00",
-   "h": "572079ce2e743e5c",
-   "room": "Ķīpsalas 6B - 318",
-   "seq": 1,
-   "start": "2027-01-12T16:30:00+02:00",
-   "subj": "Automobiļu zinātnes pamati"
-  },
-  "1675530-98213": {
-   "end": "2027-01-19T18:05:00+02:00",
-   "h": "d58f5590816edde6",
-   "room": "Ķīpsalas 6B - 318",
-   "seq": 1,
-   "start": "2027-01-19T16:30:00+02:00",
-   "subj": "Automobiļu zinātnes pamati"
-  },
   "1719198-109041": {
    "end": "2026-09-08T16:05:00+03:00",
    "h": "9310a8cbbe9c9c77",
@@ -1575,9 +1527,57 @@
    "seq": 0,
    "start": "2026-12-17T16:30:00+02:00",
    "subj": "Tēlotāja ģeometrija un inženiergrafika"
+  },
+  "1851531-98213": {
+   "end": "2026-12-08T18:05:00+02:00",
+   "h": "b6c8022ae672f4d7",
+   "room": "Ķīpsalas 6B - 318",
+   "seq": 0,
+   "start": "2026-12-08T16:30:00+02:00",
+   "subj": "Automobiļu zinātnes pamati"
+  },
+  "1851532-98213": {
+   "end": "2026-12-15T18:05:00+02:00",
+   "h": "65abbed36ee3a031",
+   "room": "Ķīpsalas 6B - 318",
+   "seq": 0,
+   "start": "2026-12-15T16:30:00+02:00",
+   "subj": "Automobiļu zinātnes pamati"
+  },
+  "1851533-98213": {
+   "end": "2026-12-22T18:05:00+02:00",
+   "h": "8c13f26519b1efea",
+   "room": "Ķīpsalas 6B - 318",
+   "seq": 0,
+   "start": "2026-12-22T16:30:00+02:00",
+   "subj": "Automobiļu zinātnes pamati"
+  },
+  "1851534-98213": {
+   "end": "2027-01-05T18:05:00+02:00",
+   "h": "bc1291737a2000a1",
+   "room": "Ķīpsalas 6B - 318",
+   "seq": 0,
+   "start": "2027-01-05T16:30:00+02:00",
+   "subj": "Automobiļu zinātnes pamati"
+  },
+  "1851535-98213": {
+   "end": "2027-01-12T18:05:00+02:00",
+   "h": "572079ce2e743e5c",
+   "room": "Ķīpsalas 6B - 318",
+   "seq": 0,
+   "start": "2027-01-12T16:30:00+02:00",
+   "subj": "Automobiļu zinātnes pamati"
+  },
+  "1851536-98213": {
+   "end": "2027-01-19T18:05:00+02:00",
+   "h": "d58f5590816edde6",
+   "room": "Ķīpsalas 6B - 318",
+   "seq": 0,
+   "start": "2027-01-19T16:30:00+02:00",
+   "subj": "Automobiļu zinātnes pamati"
   }
  },
  "include_hash": "5111cc2754e8314e",
- "updated": "2026-11-20T11:43:01Z",
+ "updated": "2026-12-02T10:51:09Z",
  "version": 1
 }

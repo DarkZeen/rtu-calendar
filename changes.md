@@ -4,6 +4,21 @@ Every room move, time shift, addition and cancellation RTU has made since
 this calendar started syncing. Newest first.
 
 <!--log-->
+## 2026-12-02 10:51 UTC
+
+- `+ 2026-12-08 16:30  Automobiļu zinātnes pamati`
+- `- 2026-12-08 16:30  Automobiļu zinātnes pamati`
+- `+ 2026-12-15 16:30  Automobiļu zinātnes pamati`
+- `- 2026-12-15 16:30  Automobiļu zinātnes pamati`
+- `+ 2026-12-22 16:30  Automobiļu zinātnes pamati`
+- `- 2026-12-22 16:30  Automobiļu zinātnes pamati`
+- `+ 2027-01-05 16:30  Automobiļu zinātnes pamati`
+- `- 2027-01-05 16:30  Automobiļu zinātnes pamati`
+- `+ 2027-01-12 16:30  Automobiļu zinātnes pamati`
+- `- 2027-01-12 16:30  Automobiļu zinātnes pamati`
+- `+ 2027-01-19 16:30  Automobiļu zinātnes pamati`
+- `- 2027-01-19 16:30  Automobiļu zinātnes pamati`
+
 ## 2026-11-20 11:43 UTC
 
 - `- 2026-12-23 10:15  Inženiermateriālu struktūra un īpašības`
