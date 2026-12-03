@@ -4,6 +4,23 @@ Every room move, time shift, addition and cancellation RTU has made since
 this calendar started syncing. Newest first.
 
 <!--log-->
+## 2026-12-03 13:23 UTC
+
+- `+ 2026-12-08 12:30  Datortehnoloģijas transportā`
+- `- 2026-12-08 12:30  Datortehnoloģijas transportā`
+- `+ 2026-12-22 12:30  Datortehnoloģijas transportā`
+- `- 2026-12-22 12:30  Datortehnoloģijas transportā`
+- `+ 2027-01-12 12:30  Datortehnoloģijas transportā`
+- `+ 2027-01-18 10:15  Datortehnoloģijas transportā`
+- `+ 2027-01-18 18:15  Automobiļu izmēģinājumi`
+- `- 2027-01-18 18:15  Automobiļu izmēģinājumi`
+- `+ 2027-01-19 12:30  Datortehnoloģijas transportā`
+- `- 2027-01-19 12:30  Matemātika`
+- `- 2027-01-19 14:30  Datortehnoloģijas transportā`
+- `- 2027-01-19 14:30  Datortehnoloģijas transportā`
+- `+ 2027-01-19 16:30  Automobiļu zinātnes pamati`
+- `- 2027-01-19 16:30  Automobiļu zinātnes pamati`
+
 ## 2026-12-02 10:51 UTC
 
 - `+ 2026-12-08 16:30  Automobiļu zinātnes pamati`

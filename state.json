@@ -192,22 +192,6 @@
    "start": "2026-11-24T12:30:00+02:00",
    "subj": "Datortehnoloģijas transportā"
   },
-  "1639148-98195": {
-   "end": "2026-12-08T14:05:00+02:00",
-   "h": "4d23a77ffeaaec4d",
-   "room": "Ķīpsalas 6A - 428 (D4.2)",
-   "seq": 0,
-   "start": "2026-12-08T12:30:00+02:00",
-   "subj": "Datortehnoloģijas transportā"
-  },
-  "1639149-98195": {
-   "end": "2026-12-22T14:05:00+02:00",
-   "h": "51c033199dd00291",
-   "room": "Ķīpsalas 6A - 428 (D4.2)",
-   "seq": 0,
-   "start": "2026-12-22T12:30:00+02:00",
-   "subj": "Datortehnoloģijas transportā"
-  },
   "1639151-98217": {
    "end": "2026-09-08T14:05:00+03:00",
    "h": "7919cd4d98352b63",
@@ -278,14 +262,6 @@
    "room": "Ķīpsalas 6A - 428 (D4.2)",
    "seq": 0,
    "start": "2027-01-05T12:30:00+02:00",
-   "subj": "Matemātika"
-  },
-  "1639160-98217": {
-   "end": "2027-01-19T14:05:00+02:00",
-   "h": "2cd2ce5892ac240e",
-   "room": "Ķīpsalas 6A - 428 (D4.2)",
-   "seq": 0,
-   "start": "2027-01-19T12:30:00+02:00",
    "subj": "Matemātika"
   },
   "1639270-98210": {
@@ -664,14 +640,6 @@
    "start": "2027-01-12T14:30:00+02:00",
    "subj": "Datortehnoloģijas transportā"
   },
-  "1719216-109041": {
-   "end": "2027-01-19T16:05:00+02:00",
-   "h": "ff5fffaf1d67c38c",
-   "room": "Ķīpsalas 6 - 225",
-   "seq": 0,
-   "start": "2027-01-19T14:30:00+02:00",
-   "subj": "Datortehnoloģijas transportā"
-  },
   "1719325-98196": {
    "end": "2026-09-08T16:05:00+03:00",
    "h": "d9878737bb692700",
@@ -798,14 +766,6 @@
    "room": "Ķīpsalas 6 - 228",
    "seq": 0,
    "start": "2027-01-12T14:30:00+02:00",
-   "subj": "Datortehnoloģijas transportā"
-  },
-  "1719343-98196": {
-   "end": "2027-01-19T16:05:00+02:00",
-   "h": "0c27072a02063d50",
-   "room": "Ķīpsalas 6 - 228",
-   "seq": 0,
-   "start": "2027-01-19T14:30:00+02:00",
    "subj": "Datortehnoloģijas transportā"
   },
   "1719384-98208": {
@@ -1008,9 +968,9 @@
    "start": "2027-01-04T18:15:00+02:00",
    "subj": "Automobiļu izmēģinājumi"
   },
-  "1735446-98215": {
+  "1735446-122542": {
    "end": "2027-01-18T21:30:00+02:00",
-   "h": "bb809ce51082e6c0",
+   "h": "dc2bca6ac18d3e89",
    "room": "Attālināti - Cits",
    "seq": 0,
    "start": "2027-01-18T18:15:00+02:00",
@@ -1568,16 +1528,56 @@
    "start": "2027-01-12T16:30:00+02:00",
    "subj": "Automobiļu zinātnes pamati"
   },
-  "1851536-98213": {
+  "1851536-122540": {
    "end": "2027-01-19T18:05:00+02:00",
-   "h": "d58f5590816edde6",
+   "h": "a41616dc1015776a",
    "room": "Ķīpsalas 6B - 318",
    "seq": 0,
    "start": "2027-01-19T16:30:00+02:00",
    "subj": "Automobiļu zinātnes pamati"
+  },
+  "1853371-98195": {
+   "end": "2026-12-08T14:05:00+02:00",
+   "h": "4d23a77ffeaaec4d",
+   "room": "Ķīpsalas 6A - 428 (D4.2)",
+   "seq": 0,
+   "start": "2026-12-08T12:30:00+02:00",
+   "subj": "Datortehnoloģijas transportā"
+  },
+  "1853372-98195": {
+   "end": "2026-12-22T14:05:00+02:00",
+   "h": "51c033199dd00291",
+   "room": "Ķīpsalas 6A - 428 (D4.2)",
+   "seq": 0,
+   "start": "2026-12-22T12:30:00+02:00",
+   "subj": "Datortehnoloģijas transportā"
+  },
+  "1853373-98195": {
+   "end": "2027-01-12T14:05:00+02:00",
+   "h": "eac824014ff3f6c1",
+   "room": "Ķīpsalas 6A - 428 (D4.2)",
+   "seq": 0,
+   "start": "2027-01-12T12:30:00+02:00",
+   "subj": "Datortehnoloģijas transportā"
+  },
+  "1853374-122566": {
+   "end": "2027-01-19T14:05:00+02:00",
+   "h": "e15850cc51ce27ad",
+   "room": "Ķīpsalas 6A - 428 (D4.2)",
+   "seq": 0,
+   "start": "2027-01-19T12:30:00+02:00",
+   "subj": "Datortehnoloģijas transportā"
+  },
+  "1853375-122567": {
+   "end": "2027-01-18T11:50:00+02:00",
+   "h": "fe1fe397b2e74674",
+   "room": "Ķīpsalas 6A - 428 (D4.2)",
+   "seq": 0,
+   "start": "2027-01-18T10:15:00+02:00",
+   "subj": "Datortehnoloģijas transportā"
   }
  },
  "include_hash": "5111cc2754e8314e",
- "updated": "2026-12-02T10:51:09Z",
+ "updated": "2026-12-03T13:23:38Z",
  "version": 1
 }
